@@ -1,4 +1,3 @@
-import React from 'react';
 import Hero from './Hero';
 import Services from './Services';
 import { motion } from 'framer-motion';

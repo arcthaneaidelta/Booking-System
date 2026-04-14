@@ -13,7 +13,6 @@ import {
   Clock,
   MoreVertical
 } from 'lucide-react';
-import Button from '../../components/Button';
 
 interface AdminDashboardProps {
   onExit: () => void;
